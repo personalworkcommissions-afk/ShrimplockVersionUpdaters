@@ -3,7 +3,7 @@
     "Roblox Version": "version-70bb79661b974de9",
     "Dumper Version": "2.2.4",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "11:07 14/12/2026",
+    "Dumped At": "13:03 14/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 404,
@@ -23,7 +23,7 @@
             "FakeDataModel": 2800
         },
         "FakeDataModel": {
-            "Pointer": 162515408,
+            "Pointer": 162656136,
             "RealDataModel": 504
         },
         "RenderView": {
@@ -83,8 +83,8 @@
             "PrimitiveCount": 1120
         },
         "RunService": {
-            "HeartbeatTask": 33224,
-            "HeartbeatFPS": 192
+            "HeartbeatTask": 44744,
+            "HeartbeatFPS": 200
         },
         "RenderJob": {
             "RenderView": 480,
@@ -256,7 +256,7 @@
             "HumanoidState": 2216,
             "HumanoidStateID": 32,
             "FloorMaterial": 376,
-            "TargetPoint": 3
+            "TargetPoint": 320
         },
         "Seat": {
             "Occupant": 512
@@ -269,7 +269,7 @@
             "TurnSpeed": 544
         },
         "StatsItem": {
-            "Value": 96802
+            "Value": 4440
         },
         "Tool": {
             "Tooltip": 1120,
@@ -552,7 +552,7 @@
             "WorldRoot": 0,
             "RaycastMethodReference": 14133999,
             "RaycastParamsReference": 31006535,
-            "RaycastResultReference": 31006543,
+            "RaycastResultReference": 18600787,
             "WorkspaceClassDescriptor": 24,
             "WorldRootClassBase": 440
         },
