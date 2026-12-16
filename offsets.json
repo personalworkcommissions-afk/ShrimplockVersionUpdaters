@@ -558,6 +558,9 @@
             "RaycastFunction": 11011952,
             "MethodFunctionOffset": 176
         },
+        "WorldRoot": {
+            "RaycastDescriptorRva": 145561264
+        },
         "Ray": {
             "Origin": 0,
             "Direction": 12
