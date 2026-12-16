@@ -3,10 +3,10 @@
     "Roblox Version": "version-dd5930ab197f4590",
     "Dumper Version": "2.2.4",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "14:24 16/12/2026",
+    "Dumped At": "19:03 16/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
-    "Total Offsets": 404,
+    "Total Offsets": 406,
     "Offsets": {
         "TaskScheduler": {
             "Pointer": 163719928,
@@ -83,8 +83,8 @@
             "PrimitiveCount": 1120
         },
         "RunService": {
-            "HeartbeatTask": 35528,
-            "HeartbeatFPS": 192
+            "HeartbeatTask": 46584,
+            "HeartbeatFPS": 178
         },
         "RenderJob": {
             "RenderView": 480,
@@ -151,7 +151,7 @@
             "Looped": 277
         },
         "SpawnLocation": {
-            "AllowTeamChangeOnTouch": 61,
+            "AllowTeamChangeOnTouch": 472,
             "Enabled": 372,
             "Neutral": 474,
             "ForcefieldDuration": 464,
@@ -252,7 +252,7 @@
             "IsWalking": 2622,
             "MoveToPoint": 344,
             "MoveToPart": 256,
-            "WalkTimer": 0,
+            "WalkTimer": 1072,
             "HumanoidState": 2216,
             "HumanoidStateID": 32,
             "FloorMaterial": 376,
@@ -269,16 +269,16 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 152
+            "Value": 85986
         },
         "Tool": {
             "Tooltip": 1120,
             "TextureId": 856,
             "Grip": 1188,
             "Enabled": 1201,
-            "CanBeDropped": 365,
+            "CanBeDropped": 1200,
             "ManualActivationOnly": 1202,
-            "RequiresHandle": 405
+            "RequiresHandle": 1203
         },
         "Clothing": {
             "Template": 232,
@@ -316,7 +316,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 45058,
+            "Flags": 4768,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -362,7 +362,7 @@
             "ScreenGui_Enabled": 0,
             "Position": 680,
             "Size": 712,
-            "Visible": 1805,
+            "Visible": 0,
             "Image": 1648,
             "Text": 2616,
             "RichText": 2000,
@@ -546,15 +546,17 @@
             "FacesEnd": 56
         },
         "Raycast": {
-            "Ray": 0,
-            "RaycastParams": 0,
-            "RaycastResult": 0,
-            "WorldRoot": 0,
             "RaycastMethodReference": 10337503,
             "RaycastParamsReference": 33183405,
-            "RaycastResultReference": 18803207,
+            "RaycastResultReference": 33187503,
             "WorkspaceClassDescriptor": 24,
-            "WorldRootClassBase": 440
+            "WorldRootClassBase": 440,
+            "WorldRootClassDescriptor": 162982224,
+            "RaycastMethodDescriptor": 145561264,
+            "MethodNameOffset": 8,
+            "MethodOwnerOffset": 48,
+            "RaycastFunction": 11011952,
+            "MethodFunctionOffset": 176
         },
         "Ray": {
             "Origin": 0,
