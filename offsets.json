@@ -1,29 +1,29 @@
 {
     "Source": "https://offsets.imtheo.lol",
-    "Roblox Version": "version-70bb79661b974de9",
+    "Roblox Version": "version-dd5930ab197f4590",
     "Dumper Version": "2.2.4",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "13:03 14/12/2026",
+    "Dumped At": "14:24 16/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 404,
     "Offsets": {
         "TaskScheduler": {
-            "Pointer": 162195768,
+            "Pointer": 163719928,
             "JobStart": 200,
             "JobEnd": 208,
             "JobName": 24,
             "MaxFPS": 176
         },
         "VisualEngine": {
-            "Pointer": 147945528,
+            "Pointer": 149453048,
             "Dimensions": 2832,
             "ViewMatrix": 432,
             "RenderView": 3152,
             "FakeDataModel": 2800
         },
         "FakeDataModel": {
-            "Pointer": 162656136,
+            "Pointer": 164176976,
             "RealDataModel": 504
         },
         "RenderView": {
@@ -74,7 +74,7 @@
             "GameLoaded": 1512,
             "JobId": 264,
             "Workspace": 360,
-            "ScriptContext": 1088,
+            "ScriptContext": 1104,
             "PlaceVersion": 452,
             "ServerIP": 1488,
             "ToRenderView1": 480,
@@ -83,8 +83,8 @@
             "PrimitiveCount": 1120
         },
         "RunService": {
-            "HeartbeatTask": 44744,
-            "HeartbeatFPS": 200
+            "HeartbeatTask": 35528,
+            "HeartbeatFPS": 192
         },
         "RenderJob": {
             "RenderView": 480,
@@ -92,10 +92,10 @@
             "RealDataModel": 496
         },
         "Workspace": {
-            "World": 1040,
-            "ReadOnlyGravity": 2560,
-            "DistributedGameTime": 1232,
-            "CurrentCamera": 1200
+            "World": 1072,
+            "ReadOnlyGravity": 2600,
+            "DistributedGameTime": 1264,
+            "CurrentCamera": 1232
         },
         "World": {
             "Gravity": 664,
@@ -109,13 +109,13 @@
             "GlobalWind": 0
         },
         "Terrain": {
-            "GrassLength": 472,
-            "WaterReflectance": 480,
-            "WaterTransparency": 484,
-            "WaterWaveSize": 488,
-            "WaterWaveSpeed": 492,
-            "WaterColor": 456,
-            "MaterialColors": 1192
+            "GrassLength": 536,
+            "WaterReflectance": 544,
+            "WaterTransparency": 548,
+            "WaterWaveSize": 552,
+            "WaterWaveSpeed": 556,
+            "WaterColor": 520,
+            "MaterialColors": 1256
         },
         "MaterialColors": {
             "Asphalt": 48,
@@ -151,7 +151,7 @@
             "Looped": 277
         },
         "SpawnLocation": {
-            "AllowTeamChangeOnTouch": 472,
+            "AllowTeamChangeOnTouch": 61,
             "Enabled": 372,
             "Neutral": 474,
             "ForcefieldDuration": 464,
@@ -214,7 +214,7 @@
             "MinZoomDistance": 932,
             "MaxZoomDistance": 928,
             "CameraMode": 936,
-            "Mouse": 4960
+            "Mouse": 5008
         },
         "Team": {
             "BrickColor": 160
@@ -262,23 +262,23 @@
             "Occupant": 512
         },
         "VehicleSeat": {
-            "MaxSpeed": 528,
-            "SteerFloat": 532,
-            "ThrottleFloat": 536,
-            "Torque": 540,
-            "TurnSpeed": 544
+            "MaxSpeed": 520,
+            "SteerFloat": 524,
+            "ThrottleFloat": 528,
+            "Torque": 532,
+            "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 4440
+            "Value": 152
         },
         "Tool": {
             "Tooltip": 1120,
             "TextureId": 856,
             "Grip": 1188,
             "Enabled": 1201,
-            "CanBeDropped": 1200,
+            "CanBeDropped": 365,
             "ManualActivationOnly": 1202,
-            "RequiresHandle": 1203
+            "RequiresHandle": 405
         },
         "Clothing": {
             "Template": 232,
@@ -316,7 +316,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 446,
+            "Flags": 45058,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -362,7 +362,7 @@
             "ScreenGui_Enabled": 0,
             "Position": 680,
             "Size": 712,
-            "Visible": 0,
+            "Visible": 1805,
             "Image": 1648,
             "Text": 2616,
             "RichText": 2000,
@@ -380,7 +380,7 @@
             "AbsoluteRotation": 208
         },
         "UserInputService": {
-            "WindowInputState": 648
+            "WindowInputState": 656
         },
         "WindowInputState": {
             "CurrentTextBox": 72,
@@ -504,7 +504,7 @@
             "IsPlaying": 2664
         },
         "Animator": {
-            "ActiveAnimations": 2336
+            "ActiveAnimations": 2368
         },
         "LocalScript": {
             "GUID": 184,
@@ -550,9 +550,9 @@
             "RaycastParams": 0,
             "RaycastResult": 0,
             "WorldRoot": 0,
-            "RaycastMethodReference": 14133999,
-            "RaycastParamsReference": 31006535,
-            "RaycastResultReference": 18600787,
+            "RaycastMethodReference": 10337503,
+            "RaycastParamsReference": 33183405,
+            "RaycastResultReference": 18803207,
             "WorkspaceClassDescriptor": 24,
             "WorldRootClassBase": 440
         },
