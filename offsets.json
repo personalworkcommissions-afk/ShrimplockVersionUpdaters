@@ -1,29 +1,29 @@
 {
     "Source": "https://offsets.imtheo.lol",
-    "Roblox Version": "version-43c2aca1168645f1",
+    "Roblox Version": "version-c1f9d027352b4852",
     "Dumper Version": "2.2.4",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "12:27 18/12/2026",
+    "Dumped At": "12:43 20/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 408,
     "Offsets": {
         "TaskScheduler": {
-            "Pointer": 154786024,
+            "Pointer": 154786280,
             "JobStart": 200,
             "JobEnd": 208,
             "JobName": 24,
             "MaxFPS": 176
         },
         "VisualEngine": {
-            "Pointer": 149452664,
+            "Pointer": 149452920,
             "Dimensions": 2832,
             "ViewMatrix": 432,
             "RenderView": 3152,
             "FakeDataModel": 2800
         },
         "FakeDataModel": {
-            "Pointer": 155102256,
+            "Pointer": 155102512,
             "RealDataModel": 504
         },
         "RenderView": {
@@ -83,8 +83,8 @@
             "PrimitiveCount": 1120
         },
         "RunService": {
-            "HeartbeatTask": 37440,
-            "HeartbeatFPS": 179
+            "HeartbeatTask": 37832,
+            "HeartbeatFPS": 200
         },
         "RenderJob": {
             "RenderView": 480,
@@ -153,7 +153,7 @@
         "SpawnLocation": {
             "AllowTeamChangeOnTouch": 472,
             "Enabled": 372,
-            "Neutral": 474,
+            "Neutral": 292,
             "ForcefieldDuration": 464,
             "TeamColor": 468
         },
@@ -256,7 +256,7 @@
             "HumanoidState": 2216,
             "HumanoidStateID": 32,
             "FloorMaterial": 376,
-            "TargetPoint": 3
+            "TargetPoint": 320
         },
         "Seat": {
             "Occupant": 512
@@ -269,7 +269,7 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 4266
+            "Value": 77466
         },
         "Tool": {
             "Tooltip": 1120,
@@ -304,7 +304,7 @@
             "Primitive": 376,
             "Transparency": 280,
             "Color3": 284,
-            "Shape": 448,
+            "Shape": 0,
             "Massless": 290,
             "CastShadow": 288,
             "Locked": 289,
@@ -316,7 +316,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 70947,
+            "Flags": 12868,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -362,7 +362,7 @@
             "ScreenGui_Enabled": 0,
             "Position": 680,
             "Size": 712,
-            "Visible": 3276,
+            "Visible": 1813,
             "Image": 1648,
             "Text": 2616,
             "RichText": 2000,
@@ -421,7 +421,7 @@
             "SkyboxLf": 368,
             "SkyboxRt": 416,
             "SkyboxUp": 464,
-            "SunAngularSize": 151,
+            "SunAngularSize": 548,
             "MoonAngularSize": 556,
             "SunTextureId": 512,
             "MoonTextureId": 176,
@@ -546,21 +546,21 @@
             "FacesEnd": 56
         },
         "Raycast": {
-            "RaycastMethodReference": 10337247,
-            "RaycastParamsReference": 31391287,
-            "RaycastResultReference": 31391295,
+            "RaycastMethodReference": 10337311,
+            "RaycastParamsReference": 31391351,
+            "RaycastResultReference": 18802951,
             "WorkspaceClassDescriptor": 24,
             "WorldRootClassBase": 440,
-            "WorldRootClassDescriptor": 154048320,
+            "WorldRootClassDescriptor": 154048576,
             "ClassMethodsVector": 208,
-            "RaycastMethodDescriptor": 145560880,
+            "RaycastMethodDescriptor": 145561136,
             "MethodNameOffset": 8,
             "MethodOwnerOffset": 48,
-            "RaycastFunction": 11011696,
+            "RaycastFunction": 11011760,
             "MethodFunctionOffset": 176
         },
         "WorldRoot": {
-            "RaycastDescriptorRva": 145560880
+            "RaycastDescriptorRva": 145561136
         },
         "Ray": {
             "Origin": 0,
