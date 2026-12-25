@@ -1,15 +1,15 @@
 {
     "Source": "https://offsets.imtheo.lol",
-    "Roblox Version": "version-c1f9d027352b4852",
+    "Roblox Version": "version-52ce6b53b208434f",
     "Dumper Version": "2.2.4",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "12:43 20/12/2026",
+    "Dumped At": "15:11 25/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 408,
     "Offsets": {
         "TaskScheduler": {
-            "Pointer": 154786280,
+            "Pointer": 154786264,
             "JobStart": 200,
             "JobEnd": 208,
             "JobName": 24,
@@ -153,7 +153,7 @@
         "SpawnLocation": {
             "AllowTeamChangeOnTouch": 472,
             "Enabled": 372,
-            "Neutral": 292,
+            "Neutral": 474,
             "ForcefieldDuration": 464,
             "TeamColor": 468
         },
@@ -269,7 +269,7 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 77466
+            "Value": 1354
         },
         "Tool": {
             "Tooltip": 1120,
@@ -316,7 +316,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 12868,
+            "Flags": 2363,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -362,7 +362,7 @@
             "ScreenGui_Enabled": 0,
             "Position": 680,
             "Size": 712,
-            "Visible": 1813,
+            "Visible": 0,
             "Image": 1648,
             "Text": 2616,
             "RichText": 2000,
@@ -546,17 +546,17 @@
             "FacesEnd": 56
         },
         "Raycast": {
-            "RaycastMethodReference": 10337311,
-            "RaycastParamsReference": 31391351,
-            "RaycastResultReference": 18802951,
+            "RaycastMethodReference": 10337343,
+            "RaycastParamsReference": 31392967,
+            "RaycastResultReference": 18802983,
             "WorkspaceClassDescriptor": 24,
             "WorldRootClassBase": 440,
-            "WorldRootClassDescriptor": 154048576,
+            "WorldRootClassDescriptor": 154048560,
             "ClassMethodsVector": 208,
             "RaycastMethodDescriptor": 145561136,
             "MethodNameOffset": 8,
             "MethodOwnerOffset": 48,
-            "RaycastFunction": 11011760,
+            "RaycastFunction": 11011792,
             "MethodFunctionOffset": 176
         },
         "WorldRoot": {
