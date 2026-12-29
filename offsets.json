@@ -1,29 +1,29 @@
 {
     "Source": "https://offsets.imtheo.lol",
-    "Roblox Version": "version-52ce6b53b208434f",
+    "Roblox Version": "version-dad5a61e875c45b3",
     "Dumper Version": "2.2.4",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "15:11 25/12/2026",
+    "Dumped At": "17:52 29/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 408,
     "Offsets": {
         "TaskScheduler": {
-            "Pointer": 154786264,
+            "Pointer": 154794632,
             "JobStart": 200,
             "JobEnd": 208,
             "JobName": 24,
             "MaxFPS": 176
         },
         "VisualEngine": {
-            "Pointer": 149452920,
+            "Pointer": 149461240,
             "Dimensions": 2832,
             "ViewMatrix": 432,
             "RenderView": 3152,
             "FakeDataModel": 2800
         },
         "FakeDataModel": {
-            "Pointer": 155102512,
+            "Pointer": 155110896,
             "RealDataModel": 504
         },
         "RenderView": {
@@ -83,8 +83,8 @@
             "PrimitiveCount": 1120
         },
         "RunService": {
-            "HeartbeatTask": 37832,
-            "HeartbeatFPS": 200
+            "HeartbeatTask": 696,
+            "HeartbeatFPS": 219
         },
         "RenderJob": {
             "RenderView": 480,
@@ -269,7 +269,7 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 1354
+            "Value": 53425
         },
         "Tool": {
             "Tooltip": 1120,
@@ -303,8 +303,8 @@
         "BasePart": {
             "Primitive": 376,
             "Transparency": 280,
-            "Color3": 284,
-            "Shape": 0,
+            "Color3": 10,
+            "Shape": 448,
             "Massless": 290,
             "CastShadow": 288,
             "Locked": 289,
@@ -316,7 +316,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 2363,
+            "Flags": 95556,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -362,7 +362,7 @@
             "ScreenGui_Enabled": 0,
             "Position": 680,
             "Size": 712,
-            "Visible": 0,
+            "Visible": 1840,
             "Image": 1648,
             "Text": 2616,
             "RichText": 2000,
@@ -371,7 +371,7 @@
             "TextColor3": 2792,
             "LayoutOrder": 788,
             "ZIndex": 828,
-            "BackgroundTransparency": 740,
+            "BackgroundTransparency": 318,
             "Rotation": 208
         },
         "GuiBase2D": {
@@ -532,10 +532,10 @@
         "LRUNode": {
             "Next": 0,
             "AssetID": 16,
-            "CachedItem": 56
+            "CachedItem": 64
         },
         "CachedItem": {
-            "FileMeshData": 40
+            "FileMeshData": 64
         },
         "FileMeshData": {
             "AABBMin": 384,
@@ -546,21 +546,21 @@
             "FacesEnd": 56
         },
         "Raycast": {
-            "RaycastMethodReference": 10337343,
-            "RaycastParamsReference": 31392967,
-            "RaycastResultReference": 18802983,
+            "RaycastMethodReference": 10337439,
+            "RaycastParamsReference": 31393063,
+            "RaycastResultReference": 18803079,
             "WorkspaceClassDescriptor": 24,
             "WorldRootClassBase": 440,
-            "WorldRootClassDescriptor": 154048560,
+            "WorldRootClassDescriptor": 154056928,
             "ClassMethodsVector": 208,
-            "RaycastMethodDescriptor": 145561136,
+            "RaycastMethodDescriptor": 145569456,
             "MethodNameOffset": 8,
             "MethodOwnerOffset": 48,
-            "RaycastFunction": 11011792,
+            "RaycastFunction": 11011888,
             "MethodFunctionOffset": 176
         },
         "WorldRoot": {
-            "RaycastDescriptorRva": 145561136
+            "RaycastDescriptorRva": 145569456
         },
         "Ray": {
             "Origin": 0,
