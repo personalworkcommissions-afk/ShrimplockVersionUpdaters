@@ -3,10 +3,10 @@
     "Roblox Version": "version-dad5a61e875c45b3",
     "Dumper Version": "2.2.4",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "17:52 29/12/2026",
+    "Dumped At": "00:40 02/01/2027",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
-    "Total Offsets": 408,
+    "Total Offsets": 415,
     "Offsets": {
         "TaskScheduler": {
             "Pointer": 154794632,
@@ -83,8 +83,8 @@
             "PrimitiveCount": 1120
         },
         "RunService": {
-            "HeartbeatTask": 696,
-            "HeartbeatFPS": 219
+            "HeartbeatTask": 0,
+            "HeartbeatFPS": 0
         },
         "RenderJob": {
             "RenderView": 480,
@@ -101,12 +101,12 @@
             "Gravity": 664,
             "worldStepsPerSec": 2296,
             "FallenPartsDestroyHeight": 652,
-            "AirProperties": 0,
-            "Primitives": 0
+            "AirProperties": 688,
+            "Primitives": 800
         },
         "AirProperties": {
-            "AirDensity": 0,
-            "GlobalWind": 0
+            "AirDensity": 24,
+            "GlobalWind": 60
         },
         "Terrain": {
             "GrassLength": 536,
@@ -210,7 +210,7 @@
             "Team": 784,
             "TeamColor": 1004,
             "LocaleId": 0,
-            "AccountAge": 916,
+            "AccountAge": 851,
             "MinZoomDistance": 932,
             "MaxZoomDistance": 928,
             "CameraMode": 936,
@@ -252,7 +252,7 @@
             "IsWalking": 2622,
             "MoveToPoint": 344,
             "MoveToPart": 256,
-            "WalkTimer": 0,
+            "WalkTimer": 1000,
             "HumanoidState": 2216,
             "HumanoidStateID": 32,
             "FloorMaterial": 376,
@@ -269,7 +269,7 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 53425
+            "Value": 376
         },
         "Tool": {
             "Tooltip": 1120,
@@ -303,7 +303,7 @@
         "BasePart": {
             "Primitive": 376,
             "Transparency": 280,
-            "Color3": 10,
+            "Color3": 284,
             "Shape": 448,
             "Massless": 290,
             "CastShadow": 288,
@@ -316,14 +316,14 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 95556,
+            "Flags": 446,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
         },
         "PrimitiveFlags": {
-            "Anchored": 2,
-            "CanCollide": 8,
+            "Anchored": 1,
+            "CanCollide": 2,
             "CanTouch": 16,
             "CanQuery": 32
         },
@@ -362,16 +362,16 @@
             "ScreenGui_Enabled": 0,
             "Position": 680,
             "Size": 712,
-            "Visible": 1840,
             "Image": 1648,
             "Text": 2616,
             "RichText": 2000,
+            "Visible": 1837,
             "BackgroundColor3": 728,
             "BorderColor3": 740,
             "TextColor3": 2792,
             "LayoutOrder": 788,
             "ZIndex": 828,
-            "BackgroundTransparency": 318,
+            "BackgroundTransparency": 764,
             "Rotation": 208
         },
         "GuiBase2D": {
@@ -545,6 +545,12 @@
             "Faces": 48,
             "FacesEnd": 56
         },
+        "MeshData": {
+            "VertexStart": 0,
+            "VertexEnd": 8,
+            "FaceStart": 48,
+            "FaceEnd": 56
+        },
         "Raycast": {
             "RaycastMethodReference": 10337439,
             "RaycastParamsReference": 31393063,
@@ -560,6 +566,9 @@
             "MethodFunctionOffset": 176
         },
         "WorldRoot": {
+            "WorkspaceClassDescriptor": 24,
+            "WorldRootClassBase": 440,
+            "WorldRootClassDescriptor": 154056928,
             "RaycastDescriptorRva": 145569456
         },
         "Ray": {
